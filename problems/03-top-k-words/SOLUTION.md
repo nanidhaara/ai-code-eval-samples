@@ -73,10 +73,10 @@ return out[:min(k, len(out))]
 
 | Version | Time per call |
 |---|---|
-| Legacy | ~760 ms |
-| Fixed | ~9 ms |
+| Legacy | ~1186 ms |
+| Fixed | ~17 ms |
 
-About **80× faster**. The exact numbers depend on the machine; the ratio grows
+About **70× faster**. The exact numbers depend on the machine; the ratio grows
 with the number of unique words.
 
 ## Possible further improvement
